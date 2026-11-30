@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sahil Gupta | Aspiring Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Sahil Gupta, a BSc CSIT graduate from Chitwan, Nepal. React, Node.js, Express and PostgreSQL projects, including a live AI chatbot website."
+    />
+    <meta property="og:title" content="Sahil Gupta | Aspiring Full Stack Developer" />
+    <meta property="og:description" content="React, Node.js and PostgreSQL projects by Sahil Gupta, Chitwan, Nepal." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#ecf0f1" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232c3e50'/%3E%3Ctext x='16' y='22.5' font-family='Arial,sans-serif' font-size='17' font-weight='700' text-anchor='middle' fill='white'%3ESG%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Apply the saved or system theme before the page paints, so there is no flash.
+      (function () {
+        var theme = "light";
+        try {
+          var saved = localStorage.getItem("theme");
+          if (saved === "light" || saved === "dark") theme = saved;
+          else if (window.matchMedia("(prefers-color-scheme: dark)").matches) theme = "dark";
+        } catch (e) {}
+        document.documentElement.setAttribute("data-theme", theme);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>This portfolio needs JavaScript. You can reach Sahil at wgsahil007@gmail.com or github.com/w-sahil007.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
