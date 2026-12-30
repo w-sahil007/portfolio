@@ -33,7 +33,7 @@ export default function App() {
           <About />
           <Contact />
           <footer className="mt-24 border-t border-line pt-6 text-sm text-muted">
-            Built with React, Tailwind CSS, Express and PostgreSQL. {new Date().getFullYear()} Sahil Gupta.
+            Built with React and Tailwind CSS. {new Date().getFullYear()} Sahil Gupta.
           </footer>
         </main>
       </div>

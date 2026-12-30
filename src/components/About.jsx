@@ -16,7 +16,7 @@ export default function About() {
         </div>
         <dl className="mt-8 border-t border-band-muted/50 pt-6 md:mt-0 md:w-60 md:flex-none md:self-center md:border-l md:border-t-0 md:pl-8 md:pt-0">
           <dt className="font-display text-lg font-semibold">Education</dt>
-          <dd className="mt-2 text-band-muted">BSc CSIT, ISMT. Completed, degree certificate awaited.</dd>
+          <dd className="mt-2 text-band-muted">BSc (Hons) Computer Systems Engineering, International School of Management and Technology (ISMT). Course duration completed; degree certificate awaited.</dd>
         </dl>
       </div>
     </section>

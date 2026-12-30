@@ -84,7 +84,7 @@ export default function Projects() {
   return (
     <section id="projects" className="py-12">
       <h2 className="text-3xl font-semibold sm:text-4xl">Projects</h2>
-      <p className="mt-3 max-w-[56ch] text-muted">Two projects I can walk you through from the database to the screen.</p>
+      <p className="mt-3 max-w-[56ch] text-muted">A selection of academic projects that reflect my experience building applications and working with web technologies.</p>
 
       <div className="mt-10 space-y-7">
         {items.map((project) => (

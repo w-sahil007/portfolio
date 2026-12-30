@@ -1,6 +1,6 @@
 # Sahil Gupta, portfolio
 
-My developer portfolio, built as a small full stack app: a React front end, an Express API and a PostgreSQL database that stores messages from the contact form.
+My portfolio, focused on frontend development and built with React, Vite and Tailwind CSS. The contact form is supported by an Express API and PostgreSQL database.
 
 ![Portfolio, light theme](docs/light.png)
 ![Portfolio, dark theme](docs/dark.png)
@@ -18,7 +18,7 @@ My developer portfolio, built as a small full stack app: a React front end, an E
 
 | Part | Tools |
 | --- | --- |
-| Front end | React 19, Vite, Tailwind CSS 4, plain JavaScript |
+| Front end | React 19, Vite, Tailwind CSS 4, JavaScript |
 | Back end | Node.js, Express 5 |
 | Database | PostgreSQL (Neon) with the `pg` driver |
 | Hosting | Vercel |
@@ -38,7 +38,7 @@ api/        Vercel entry that re-exports the Express app
 server/     Express app and database code
 src/        React app (components, hooks, content, styles)
 test/       API and validation tests
-public/     Static files, including the CV
+public/     Static files
 docs/       Screenshots used in this README
 ```
 
@@ -55,7 +55,7 @@ npm run dev
 
 Open http://localhost:5173. The API runs inside the same dev server.
 
-To save contact messages, create a `.env` file next to `package.json`:
+To save contact messages locally, copy `.env.example` to `.env` and add your own values:
 
 ```
 DATABASE_URL=your PostgreSQL connection string
@@ -75,11 +75,6 @@ The tests cover validation, the API routes, rate limiting and the site's writing
 ## Deployment
 
 The site is deployed on Vercel. `vercel.json` sends `/api/*` requests to the Express app, and the `DATABASE_URL` and `CONTACT_SALT` environment variables are set in the Vercel project. The `messages` table is created automatically when the first message arrives.
-
-## Other projects
-
-- [AI-Solutions](https://github.com/w-sahil007/ai-solutions): Django company website with an admin panel and an AI chatbot ([live](https://ai-solutions-amber.vercel.app/))
-- [PetCare](https://github.com/w-sahil007/PetCare-Android-App): native Android app for pet care, built in Java with Firebase
 
 ## Contact
 

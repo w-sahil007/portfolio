@@ -8,12 +8,13 @@ export const profile = {
   phone: "+977-9845214115",
   github: "https://github.com/w-sahil007",
   cv: "/Sahil_Gupta_CV.pdf",
-  headline: "I build things that run end to end.",
+  portfolio: "https://portfolio-blush-one-91.vercel.app/",
+  headline: "I build clean, user-focused web experiences.",
   intro: [
-    "I'm Sahil from Chitwan, Nepal. I've completed my BSc CSIT and I'm waiting for the degree certificate. I like projects where a database, a server and a screen all have to work together, because that is where most of the learning happens.",
-    "My college work covered Django, Android and relational databases. Now I'm getting hands-on with React and Node, and I'm looking for a first internship where I can learn from a team and ship real work.",
+    "I'm Sahil Gupta from Chitwan, Nepal. I have completed the course duration of my BSc (Hons) Computer Systems Engineering at the International School of Management and Technology, and I'm awaiting my degree certificate.",
+    "I'm interested in frontend development and enjoy creating clear, usable interfaces with HTML, CSS, JavaScript and React. My academic projects have also given me experience with Android application development and database-backed applications. I'm looking for an entry-level IT opportunity where I can keep learning and contribute to real projects.",
   ],
-  status: "Open to internships.",
+  status: "Open to frontend development opportunities and IT internships.",
 };
 
 export const projects = [
@@ -60,20 +61,15 @@ export const projects = [
   },
 ];
 
-export const layers = [
-  { name: "Screen", tech: "React and Tailwind CSS" },
-  { name: "Server", tech: "Node.js and Express" },
-  { name: "Data", tech: "PostgreSQL and Firebase" },
-];
-
 export const skills = [
-  { group: "Front end", items: ["JavaScript", "React", "HTML", "CSS", "Tailwind CSS"] },
-  { group: "Back end", items: ["Node.js", "Express", "Python", "Django"] },
-  { group: "Data", items: ["PostgreSQL", "SQL", "SQLite", "MongoDB", "Firebase Firestore"] },
-  { group: "Tools", items: ["Git", "GitHub", "Android Studio", "Vercel", "AI coding tools"] },
+  { group: "Programming", items: ["JavaScript", "Python (Basic)", "Java (Basic)"] },
+  { group: "Frontend", items: ["HTML", "CSS", "React.js"] },
+  { group: "Databases", items: ["PostgreSQL (Basic)", "MongoDB (Basic)"] },
+  { group: "Tools & technologies", items: ["Git", "GitHub", "Android Studio (Basic)", "Firebase (Basic)"] },
+  { group: "Additional", items: ["UI/UX Design", "Application Testing", "Debugging"] },
 ];
 
 export const about = [
-  "I use AI coding tools in my day to day work, and I treat them like a fast but sometimes wrong colleague. I read what they write, test it, and only keep code I can explain.",
-  "Testing is a habit I picked up on AI-Solutions. Bugs I found there became tests, so they could not quietly come back.",
+  "My academic work has involved building an Android application, developing a website and working with relational databases. These projects helped me practise problem-solving, testing and turning requirements into working applications.",
+  "At the moment, I'm focusing on strengthening my frontend development skills, especially JavaScript, React, HTML and CSS. I prefer learning by building projects and understanding the code I write.",
 ];
